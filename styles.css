@@ -268,6 +268,59 @@ section {
     font-size: 1.125rem;
 }
 
+/* Blog Preview Section */
+.blog-preview {
+    padding: 4rem 0;
+    background-color: var(--background);
+}
+
+.blog-preview h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--text-dark);
+}
+
+.blog-preview .card {
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.blog-preview .card:hover,
+.blog-preview .card:focus-within {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.blog-preview .card h3 {
+    margin-bottom: 1rem;
+}
+
+.blog-preview .card h3 a {
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.blog-preview .card h3 a:hover,
+.blog-preview .card h3 a:focus {
+    color: var(--primary-color);
+}
+
+.blog-preview .post-meta {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-top: 1rem;
+}
+
+.meta-separator {
+    color: var(--text-muted);
+    margin: 0 0.5rem;
+}
+
+.blog-cta {
+    text-align: center;
+    margin-top: 3rem;
+}
+
 /* About Page - Bio Section */
 .bio-intro {
     background-color: var(--background);
@@ -841,21 +894,492 @@ section {
     }
 }
 
-/* Print Styles */
-@media print {
-    .site-header,
-    .site-footer,
-    .hero-cta,
-    .contact-form {
-        display: none;
+/* Post Detail Page Styles */
+.post-hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.post-hero h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.post-meta {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.meta-separator {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.post-body {
+    padding: 4rem 0;
+    background-color: var(--background);
+}
+
+.post-content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.post-main {
+    max-width: 700px;
+}
+
+.post-article {
+    background: var(--background);
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--text-dark);
+}
+
+.post-article h2 {
+    font-size: 1.75rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+    scroll-margin-top: 2rem;
+}
+
+.post-article h3 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+    scroll-margin-top: 2rem;
+}
+
+.post-article p {
+    margin-bottom: 1.5rem;
+}
+
+.post-article ul, .post-article ol {
+    margin-bottom: 1.5rem;
+    padding-left: 2rem;
+}
+
+.post-article li {
+    margin-bottom: 0.5rem;
+}
+
+.post-article strong {
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.post-tags {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.post-tags h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.tags-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    background-color: var(--background-light);
+    color: var(--text-light);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.tag:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.post-share {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.post-share h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.share-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.share-btn {
+    background-color: var(--background-light);
+    color: var(--text-light);
+    border: 2px solid var(--border-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.share-btn:hover,
+.share-btn:focus {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.post-navigation {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.nav-prev {
+    text-align: left;
+}
+
+.nav-next {
+    text-align: right;
+}
+
+.post-navigation .nav-link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    transition: background-color var(--transition-fast);
+}
+
+.post-navigation .nav-link:hover,
+.post-navigation .nav-link:focus {
+    background-color: var(--background-light);
+    color: var(--primary-color);
+}
+
+.nav-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.nav-title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* Sidebar */
+.post-sidebar {
+    position: sticky;
+    top: 6rem;
+    height: fit-content;
+}
+
+.sidebar-section {
+    background: var(--background-light);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+}
+
+.sidebar-section h3 {
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.author-avatar {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+.author-details h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+    color: var(--text-dark);
+}
+
+.author-details p {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.toc ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.toc li {
+    margin-bottom: 0.5rem;
+}
+
+.toc a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color var(--transition-fast);
+    display: block;
+    padding: 0.25rem 0;
+}
+
+.toc a:hover,
+.toc a:focus {
+    color: var(--primary-color);
+}
+
+.toc-h3 {
+    padding-left: 1rem;
+}
+
+/* Related Posts */
+.related-posts {
+    background-color: var(--background-light);
+    padding: 4rem 0;
+}
+
+.related-posts h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--text-dark);
+}
+
+.related-posts .card {
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.related-posts .card:hover,
+.related-posts .card:focus-within {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.related-posts .card h3 {
+    margin-bottom: 1rem;
+}
+
+.related-posts .card h3 a {
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.related-posts .card h3 a:hover,
+.related-posts .card h3 a:focus {
+    color: var(--primary-color);
+}
+
+.related-posts .post-meta {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-top: 1rem;
+}
+
+/* Error State */
+.error-state {
+    padding: 6rem 0;
+    text-align: center;
+    background-color: var(--background-light);
+}
+
+.error-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.error-content p {
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+    color: var(--text-light);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Loading State */
+.loading-state {
+    padding: 6rem 0;
+    text-align: center;
+    background-color: var(--background-light);
+}
+
+.loading-content p {
+    font-size: 1.125rem;
+    color: var(--text-light);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .post-content-wrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
     }
 
-    body {
+    .post-sidebar {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+    }
+
+    .sidebar-section {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .post-hero {
+        padding: 3rem 0;
+    }
+
+    .post-hero h1 {
+        font-size: 2rem;
+    }
+
+    .post-body {
+        padding: 3rem 0;
+    }
+
+    .post-article {
+        font-size: 1rem;
+    }
+
+    .post-article h2 {
+        font-size: 1.5rem;
+    }
+
+    .post-article h3 {
+        font-size: 1.25rem;
+    }
+
+    .post-navigation {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .share-buttons {
+        justify-content: center;
+    }
+
+    .related-posts .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .post-hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .post-meta {
+        font-size: 0.875rem;
+    }
+
+    .post-body {
+        padding: 2rem 0;
+    }
+
+    .share-buttons {
+        flex-direction: column;
+    }
+
+    .share-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .post-hero {
+        background: none;
+        color: black;
+        padding: 2rem 0;
+        border-bottom: 2px solid black;
+    }
+
+    .post-hero h1 {
         color: black;
     }
 
-    a {
+    .post-meta {
+        color: black;
+    }
+
+    .post-sidebar,
+    .post-share,
+    .post-navigation,
+    .related-posts,
+    .site-header,
+    .site-footer {
+        display: none;
+    }
+
+    .post-content-wrapper {
+        grid-template-columns: 1fr;
+        max-width: none;
+    }
+
+    .post-article {
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+
+    .post-article a {
         text-decoration: underline;
+    }
+
+    .tag {
+        background: none;
+        border: 1px solid black;
     }
 }
 
@@ -868,6 +1392,19 @@ section {
     }
 
     .btn {
+        border: 2px solid currentColor;
+    }
+
+    .post-hero {
+        background: black;
+        color: white;
+    }
+
+    .tag {
+        border: 2px solid currentColor;
+    }
+
+    .share-btn {
         border: 2px solid currentColor;
     }
 }

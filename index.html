@@ -14,6 +14,7 @@
                 <a href="index.html" class="logo">My Portfolio</a>
                 <ul class="nav-menu">
                     <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                    <li><a href="post.html?id=getting-started-with-web-development" class="nav-link">Blog</a></li>
                     <li><a href="about.html" class="nav-link">About</a></li>
                     <li><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
@@ -39,6 +40,18 @@
                 <p>I specialize in building beautiful, accessible, and user-friendly websites and applications. With a passion for clean code and thoughtful design, I bring ideas to life on the web.</p>
             </div>
         </section>
+
+        <section class="blog-preview">
+            <div class="container">
+                <h2>Latest Blog Posts</h2>
+                <div id="blog-posts-grid" class="card-grid">
+                    <!-- Blog posts will be inserted here -->
+                </div>
+                <div class="blog-cta">
+                    <a href="#" class="btn btn-primary" id="view-all-posts">View All Posts</a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -52,6 +65,7 @@
                     <h3>Quick Links</h3>
                     <ul class="footer-links">
                         <li><a href="index.html">Home</a></li>
+                        <li><a href="post.html?id=getting-started-with-web-development">Blog</a></li>
                         <li><a href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
@@ -70,5 +84,46 @@
             </div>
         </div>
     </footer>
+    <script src="blog-data.js"></script>
+    <script>
+        // Format date
+        function formatDate(dateString) {
+            const options = { year: 'numeric', month: 'long', day: 'numeric' };
+            return new Date(dateString).toLocaleDateString(undefined, options);
+        }
+
+        // Load blog posts on homepage
+        function loadBlogPosts() {
+            const postsContainer = document.getElementById('blog-posts-grid');
+            
+            // Show only the 3 most recent posts
+            const recentPosts = blogPosts.slice(0, 3);
+            
+            postsContainer.innerHTML = recentPosts.map(post => `
+                <article class="card">
+                    <div class="card-content">
+                        <h3><a href="post.html?id=${post.id}">${post.title}</a></h3>
+                        <p>${post.excerpt}</p>
+                        <div class="post-meta">
+                            <span>${formatDate(post.date)}</span>
+                            <span class="meta-separator">•</span>
+                            <span>${post.category}</span>
+                            <span class="meta-separator">•</span>
+                            <span>${post.readTime}</span>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+
+            // Update the "View All Posts" link to show the first post
+            const viewAllLink = document.getElementById('view-all-posts');
+            if (blogPosts.length > 0) {
+                viewAllLink.href = `post.html?id=${blogPosts[0].id}`;
+            }
+        }
+
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', loadBlogPosts);
+    </script>
 </body>
 </html>

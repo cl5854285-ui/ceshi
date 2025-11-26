@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog post detail page">
+    <title>Blog Post - My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="index.html" class="logo">My Portfolio</a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="post.html?id=getting-started-with-web-development" class="nav-link">Blog</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Error State (hidden by default) -->
+        <div id="error-state" class="error-state" style="display: none;">
+            <div class="container">
+                <div class="error-content">
+                    <h1>Post Not Found</h1>
+                    <p>Sorry, the blog post you're looking for doesn't exist or has been removed.</p>
+                    <a href="index.html" class="btn btn-primary">Back to Homepage</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading State (shown initially) -->
+        <div id="loading-state" class="loading-state">
+            <div class="container">
+                <div class="loading-content">
+                    <p>Loading post...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post Content (hidden initially) -->
+        <div id="post-content" style="display: none;">
+            <!-- Hero Banner -->
+            <section class="post-hero">
+                <div class="container">
+                    <h1 id="post-title"></h1>
+                    <div class="post-meta">
+                        <span id="post-date"></span>
+                        <span class="meta-separator">•</span>
+                        <span id="post-category"></span>
+                        <span class="meta-separator">•</span>
+                        <span id="post-read-time"></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Post Body -->
+            <section class="post-body">
+                <div class="container">
+                    <div class="post-content-wrapper">
+                        <div class="post-main">
+                            <article id="post-article" class="post-article">
+                                <!-- Content will be inserted here -->
+                            </article>
+
+                            <!-- Tags -->
+                            <div class="post-tags">
+                                <h3>Tags</h3>
+                                <div id="post-tags-list" class="tags-list">
+                                    <!-- Tags will be inserted here -->
+                                </div>
+                            </div>
+
+                            <!-- Share Buttons -->
+                            <div class="post-share">
+                                <h3>Share this post</h3>
+                                <div class="share-buttons">
+                                    <button id="share-twitter" class="share-btn" aria-label="Share on Twitter">
+                                        <span>Twitter</span>
+                                    </button>
+                                    <button id="share-facebook" class="share-btn" aria-label="Share on Facebook">
+                                        <span>Facebook</span>
+                                    </button>
+                                    <button id="share-linkedin" class="share-btn" aria-label="Share on LinkedIn">
+                                        <span>LinkedIn</span>
+                                    </button>
+                                    <button id="copy-link" class="share-btn" aria-label="Copy link">
+                                        <span>Copy Link</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Navigation -->
+                            <nav class="post-navigation" aria-label="Post navigation">
+                                <div id="prev-post" class="nav-prev">
+                                    <!-- Previous post will be inserted here -->
+                                </div>
+                                <div id="next-post" class="nav-next">
+                                    <!-- Next post will be inserted here -->
+                                </div>
+                            </nav>
+                        </div>
+
+                        <!-- Sidebar -->
+                        <aside class="post-sidebar">
+                            <div class="sidebar-section">
+                                <h3>Author</h3>
+                                <div class="author-info">
+                                    <div class="author-avatar">
+                                        <span id="author-initials"></span>
+                                    </div>
+                                    <div class="author-details">
+                                        <h4 id="author-name"></h4>
+                                        <p>Web Developer & Designer</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="sidebar-section">
+                                <h3>Table of Contents</h3>
+                                <nav id="table-of-contents" class="toc">
+                                    <!-- TOC will be generated here -->
+                                </nav>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Related Posts -->
+            <section class="related-posts">
+                <div class="container">
+                    <h2>Related Posts</h2>
+                    <div id="related-posts-grid" class="card-grid">
+                        <!-- Related posts will be inserted here -->
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>My Portfolio</h3>
+                    <p>Building the web, one pixel at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="post.html?id=getting-started-with-web-development">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="https://github.com" aria-label="GitHub Profile">GitHub</a></li>
+                        <li><a href="https://linkedin.com" aria-label="LinkedIn Profile">LinkedIn</a></li>
+                        <li><a href="https://twitter.com" aria-label="Twitter Profile">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="blog-data.js"></script>
+    <script>
+        // Get post ID from URL parameters
+        function getPostId() {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get('id');
+        }
+
+        // Format date
+        function formatDate(dateString) {
+            const options = { year: 'numeric', month: 'long', day: 'numeric' };
+            return new Date(dateString).toLocaleDateString(undefined, options);
+        }
+
+        // Generate table of contents
+        function generateTOC(content) {
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = content;
+            const headings = tempDiv.querySelectorAll('h2, h3');
+            
+            if (headings.length === 0) return '';
+            
+            let tocHTML = '<ul>';
+            headings.forEach((heading, index) => {
+                const id = `heading-${index}`;
+                heading.id = id;
+                const level = heading.tagName.toLowerCase();
+                tocHTML += `<li class="toc-${level}"><a href="#${id}">${heading.textContent}</a></li>`;
+            });
+            tocHTML += '</ul>';
+            
+            return tocHTML;
+        }
+
+        // Render post
+        function renderPost(post) {
+            // Update page title
+            document.title = `${post.title} - My Portfolio`;
+            
+            // Update meta description
+            const metaDescription = document.querySelector('meta[name="description"]');
+            if (metaDescription) {
+                metaDescription.content = post.excerpt;
+            }
+
+            // Hero banner
+            document.getElementById('post-title').textContent = post.title;
+            document.getElementById('post-date').textContent = formatDate(post.date);
+            document.getElementById('post-category').textContent = post.category;
+            document.getElementById('post-read-time').textContent = post.readTime;
+
+            // Article content
+            document.getElementById('post-article').innerHTML = post.content;
+
+            // Tags
+            const tagsContainer = document.getElementById('post-tags-list');
+            tagsContainer.innerHTML = post.tags.map(tag => 
+                `<span class="tag">${tag}</span>`
+            ).join('');
+
+            // Author info
+            document.getElementById('author-name').textContent = post.author;
+            const initials = post.author.split(' ').map(name => name[0]).join('').toUpperCase();
+            document.getElementById('author-initials').textContent = initials;
+
+            // Table of contents
+            const tocHTML = generateTOC(post.content);
+            document.getElementById('table-of-contents').innerHTML = tocHTML;
+
+            // Navigation
+            const adjacent = getAdjacentPosts(post);
+            const prevContainer = document.getElementById('prev-post');
+            const nextContainer = document.getElementById('next-post');
+
+            if (adjacent.previous) {
+                prevContainer.innerHTML = `
+                    <a href="post.html?id=${adjacent.previous.id}" class="nav-link">
+                        <span class="nav-label">← Previous</span>
+                        <span class="nav-title">${adjacent.previous.title}</span>
+                    </a>
+                `;
+            } else {
+                prevContainer.innerHTML = '';
+            }
+
+            if (adjacent.next) {
+                nextContainer.innerHTML = `
+                    <a href="post.html?id=${adjacent.next.id}" class="nav-link">
+                        <span class="nav-label">Next →</span>
+                        <span class="nav-title">${adjacent.next.title}</span>
+                    </a>
+                `;
+            } else {
+                nextContainer.innerHTML = '';
+            }
+
+            // Related posts
+            const relatedPosts = getRelatedPosts(post);
+            const relatedContainer = document.getElementById('related-posts-grid');
+            
+            if (relatedPosts.length > 0) {
+                relatedContainer.innerHTML = relatedPosts.map(relatedPost => `
+                    <article class="card">
+                        <div class="card-content">
+                            <h3><a href="post.html?id=${relatedPost.id}">${relatedPost.title}</a></h3>
+                            <p>${relatedPost.excerpt}</p>
+                            <div class="post-meta">
+                                <span>${formatDate(relatedPost.date)}</span>
+                                <span class="meta-separator">•</span>
+                                <span>${relatedPost.category}</span>
+                            </div>
+                        </div>
+                    </article>
+                `).join('');
+            } else {
+                document.querySelector('.related-posts').style.display = 'none';
+            }
+
+            // Setup share buttons
+            setupShareButtons(post);
+
+            // Show post content
+            document.getElementById('loading-state').style.display = 'none';
+            document.getElementById('post-content').style.display = 'block';
+        }
+
+        // Setup share buttons
+        function setupShareButtons(post) {
+            const url = window.location.href;
+            const title = post.title;
+            const description = post.excerpt;
+
+            // Twitter
+            document.getElementById('share-twitter').addEventListener('click', () => {
+                window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(url)}`, '_blank');
+            });
+
+            // Facebook
+            document.getElementById('share-facebook').addEventListener('click', () => {
+                window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, '_blank');
+            });
+
+            // LinkedIn
+            document.getElementById('share-linkedin').addEventListener('click', () => {
+                window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`, '_blank');
+            });
+
+            // Copy link
+            document.getElementById('copy-link').addEventListener('click', async () => {
+                try {
+                    await navigator.clipboard.writeText(url);
+                    const btn = document.getElementById('copy-link');
+                    const originalText = btn.innerHTML;
+                    btn.innerHTML = '<span>Copied!</span>';
+                    setTimeout(() => {
+                        btn.innerHTML = originalText;
+                    }, 2000);
+                } catch (err) {
+                    console.error('Failed to copy link:', err);
+                }
+            });
+        }
+
+        // Show error state
+        function showError() {
+            document.getElementById('loading-state').style.display = 'none';
+            document.getElementById('error-state').style.display = 'block';
+            document.title = 'Post Not Found - My Portfolio';
+        }
+
+        // Initialize page
+        function init() {
+            const postId = getPostId();
+            
+            if (!postId) {
+                showError();
+                return;
+            }
+
+            const post = getPostById(postId);
+            
+            if (!post) {
+                showError();
+                return;
+            }
+
+            renderPost(post);
+        }
+
+        // Run initialization when DOM is loaded
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>

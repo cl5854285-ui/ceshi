@@ -1,8 +1,25 @@
 # Portfolio Website
 
-A modern, accessible portfolio website featuring About and Contact pages with reusable components.
+A modern, accessible portfolio website featuring About, Contact, and Blog pages with reusable components.
 
 ## Features
+
+### Blog System (`post.html`)
+- **Post Detail Page**: Dynamic blog post rendering with query parameter routing (e.g., `post.html?id=slug`)
+- **Hero Banner**: Eye-catching header with post title and metadata
+- **Post Metadata**: Display of publication date, category, tags, and reading time
+- **Share Buttons**: Social media sharing (Twitter, Facebook, LinkedIn) and copy link functionality
+- **Full Content Rendering**: Rich HTML content with proper typography and styling
+- **Navigation**: Previous/next post navigation with smooth transitions
+- **Related Posts**: Intelligent related posts based on category and tags
+- **Error Handling**: Graceful handling of invalid or missing post IDs
+- **Table of Contents**: Auto-generated navigation for long-form content
+- **Author Information**: Sidebar with author details and avatar
+- **Responsive Design**: Mobile-optimized layout with sidebar repositioning
+
+### Home Page (`index.html`)
+- **Blog Preview**: Latest blog posts displayed on the homepage
+- **Quick Navigation**: Easy access to blog content from the main page
 
 ### About Page (`about.html`)
 - **Biography Section**: Introduction with profile image and personal narrative
@@ -17,10 +34,35 @@ A modern, accessible portfolio website featuring About and Contact pages with re
 - **Location Map**: Placeholder for map integration
 
 ### Shared Components
-- **Header/Navigation**: Consistent across all pages with active state indicators
+- **Header/Navigation**: Consistent across all pages with active state indicators and blog navigation
 - **Footer**: Site-wide footer with quick links and social media
 - **Cards**: Reusable card components with hover effects
 - **Icon Rows**: Flexible icon display components
+
+## Blog Data Structure
+
+The blog system uses a JavaScript data file (`blog-data.js`) with the following structure:
+
+```javascript
+{
+    id: 'unique-post-slug',
+    title: 'Post Title',
+    excerpt: 'Brief description',
+    content: 'Full HTML content',
+    date: 'YYYY-MM-DD',
+    category: 'Category Name',
+    tags: ['tag1', 'tag2', 'tag3'],
+    author: 'Author Name',
+    readTime: 'X min read'
+}
+```
+
+## URL Structure
+
+- **Homepage**: `index.html`
+- **Blog Post**: `post.html?id=post-slug`
+- **About**: `about.html`
+- **Contact**: `contact.html`
 
 ## Accessibility Features
 
@@ -36,13 +78,16 @@ A modern, accessible portfolio website featuring About and Contact pages with re
 - **Responsive Design**: Mobile-friendly layouts
 - **Reduced Motion**: Respects `prefers-reduced-motion` setting
 - **High Contrast Mode**: Supports `prefers-contrast: high`
+- **Skip Links**: Quick navigation to main content for screen readers
 
 ## File Structure
 
 ```
-├── index.html              # Home page
+├── index.html              # Home page with blog preview
 ├── about.html              # About page with biography
 ├── contact.html            # Contact page with form
+├── post.html               # Blog post detail page
+├── blog-data.js            # Blog posts data and utility functions
 ├── styles.css              # Main stylesheet
 ├── form-validation.js      # Client-side form validation
 └── README.md              # Documentation
@@ -50,7 +95,13 @@ A modern, accessible portfolio website featuring About and Contact pages with re
 
 ## Usage
 
-Simply open any HTML file in a web browser. No build process required.
+Simply open any HTML file in a web browser. For blog posts, use the format:
+`post.html?id=post-slug`
+
+Example URLs:
+- `post.html?id=getting-started-with-web-development`
+- `post.html?id=responsive-design-principles`
+- `post.html?id=javascript-best-practices`
 
 ## Browser Support
 
@@ -75,6 +126,13 @@ Edit CSS custom properties in `styles.css`:
 - Update text content directly in HTML files
 - Replace placeholder images with actual images
 - Modify social media links in the footer
+- Add new blog posts by updating `blog-data.js`
+
+### Adding New Blog Posts
+1. Add a new post object to the `blogPosts` array in `blog-data.js`
+2. Ensure the `id` is URL-friendly (lowercase, hyphens instead of spaces)
+3. Use HTML format for the `content` field
+4. The post will automatically be available at `post.html?id=your-post-id`
 
 ## Form Validation
 
