@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spacing & Layout - Design System</title>
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/typography.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="index.html" class="logo">Design System</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="components.html" class="nav-link">Components</a></li>
+                <li><a href="colors.html" class="nav-link">Colors</a></li>
+                <li><a href="typography.html" class="nav-link">Typography</a></li>
+                <li><a href="spacing.html" class="nav-link active">Spacing</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero-title">Spacing & Layout System</h1>
+                <p class="hero-subtitle">Consistent, responsive spacing and flexible layout components</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Spacing Scale (8px Base Unit)</h2>
+                <p>All spacing follows an 8px base unit for consistency. This creates a predictable, scalable system.</p>
+                <div class="demo-area">
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box" style="margin-bottom: 0;">
+                            <div style="width: 4px; height: 40px; background: var(--color-primary);"></div>
+                            <span>0.25rem (4px) - Space 1</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 8px; height: 40px; background: var(--color-primary);"></div>
+                            <span>0.5rem (8px) - Space 2</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 12px; height: 40px; background: var(--color-primary);"></div>
+                            <span>0.75rem (12px) - Space 3</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 16px; height: 40px; background: var(--color-primary);"></div>
+                            <span>1rem (16px) - Space 4</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 20px; height: 40px; background: var(--color-primary);"></div>
+                            <span>1.25rem (20px) - Space 5</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 24px; height: 40px; background: var(--color-primary);"></div>
+                            <span>1.5rem (24px) - Space 6</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 32px; height: 40px; background: var(--color-primary);"></div>
+                            <span>2rem (32px) - Space 8</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 40px; height: 40px; background: var(--color-primary);"></div>
+                            <span>2.5rem (40px) - Space 10</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 48px; height: 40px; background: var(--color-primary);"></div>
+                            <span>3rem (48px) - Space 12</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo mb-8">
+                        <div class="spacing-box">
+                            <div style="width: 64px; height: 40px; background: var(--color-primary);"></div>
+                            <span>4rem (64px) - Space 16</span>
+                        </div>
+                    </div>
+
+                    <div class="spacing-demo">
+                        <div class="spacing-box">
+                            <div style="width: 96px; height: 40px; background: var(--color-primary);"></div>
+                            <span>6rem (96px) - Space 24</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <div class="container">
+                <h2>Responsive Breakpoints</h2>
+                <div class="grid grid-2">
+                    <div class="detail-box">
+                        <h4>Mobile First Approach</h4>
+                        <p>The base styles are designed for mobile devices first, then progressively enhanced for larger screens.</p>
+                        <ul class="list">
+                            <li><strong>360px - 576px:</strong> Small & Mobile</li>
+                            <li><strong>576px:</strong> Mobile breakpoint</li>
+                            <li><strong>768px:</strong> Tablet breakpoint</li>
+                            <li><strong>1024px:</strong> Large tablet breakpoint</li>
+                            <li><strong>1200px:</strong> Desktop breakpoint</li>
+                            <li><strong>1400px:</strong> Large desktop breakpoint</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h4>Container Widths</h4>
+                        <p>Containers have max-widths that scale with breakpoints, ensuring optimal content width on all devices.</p>
+                        <ul class="list">
+                            <li><strong>Mobile:</strong> 100% (with gutters)</li>
+                            <li><strong>Tablet:</strong> 720px max-width</li>
+                            <li><strong>Large Tablet:</strong> 960px max-width</li>
+                            <li><strong>Desktop:</strong> 1140px max-width</li>
+                            <li><strong>Large Desktop:</strong> 1320px max-width</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Grid System</h2>
+                <p>Responsive 12-column grid system that adapts to different screen sizes.</p>
+
+                <div style="margin-bottom: var(--space-12);">
+                    <h3>2-Column Grid</h3>
+                    <div class="grid grid-2">
+                        <div class="demo-grid-item">Column 1</div>
+                        <div class="demo-grid-item">Column 2</div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: var(--space-12);">
+                    <h3>3-Column Grid</h3>
+                    <div class="grid grid-3">
+                        <div class="demo-grid-item">Column 1</div>
+                        <div class="demo-grid-item">Column 2</div>
+                        <div class="demo-grid-item">Column 3</div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: var(--space-12);">
+                    <h3>4-Column Grid</h3>
+                    <div class="grid grid-4">
+                        <div class="demo-grid-item">Column 1</div>
+                        <div class="demo-grid-item">Column 2</div>
+                        <div class="demo-grid-item">Column 3</div>
+                        <div class="demo-grid-item">Column 4</div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: var(--space-12);">
+                    <h3>Auto-responsive Grid (min 250px per item)</h3>
+                    <div class="grid grid-auto">
+                        <div class="demo-grid-item">Item 1</div>
+                        <div class="demo-grid-item">Item 2</div>
+                        <div class="demo-grid-item">Item 3</div>
+                        <div class="demo-grid-item">Item 4</div>
+                        <div class="demo-grid-item">Item 5</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Mixed Column Spanning</h3>
+                    <div class="grid grid-3">
+                        <div class="demo-grid-item col-span-full">Full Width (spans all columns)</div>
+                        <div class="demo-grid-item col-span-2">2 Column Span</div>
+                        <div class="demo-grid-item">1 Column</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <div class="container">
+                <h2>Flexbox Utilities</h2>
+                <div class="grid grid-2">
+                    <div style="margin-bottom: var(--space-8);">
+                        <h4>Flex Row (default)</h4>
+                        <div class="flex gap-2 p-4" style="background: var(--color-background-tertiary); border-radius: var(--radius-lg);">
+                            <div class="demo-flex-item">Item 1</div>
+                            <div class="demo-flex-item">Item 2</div>
+                            <div class="demo-flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: var(--space-8);">
+                        <h4>Flex Column</h4>
+                        <div class="flex flex-col gap-2 p-4" style="background: var(--color-background-tertiary); border-radius: var(--radius-lg);">
+                            <div class="demo-flex-item">Item 1</div>
+                            <div class="demo-flex-item">Item 2</div>
+                            <div class="demo-flex-item">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: var(--space-8);">
+                        <h4>Flex Centered</h4>
+                        <div class="flex-center gap-2 p-4" style="background: var(--color-background-tertiary); border-radius: var(--radius-lg); height: 120px;">
+                            <div class="demo-flex-item">Centered</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: var(--space-8);">
+                        <h4>Flex Space-Between</h4>
+                        <div class="flex-between p-4" style="background: var(--color-background-tertiary); border-radius: var(--radius-lg);">
+                            <div class="demo-flex-item">Item 1</div>
+                            <div class="demo-flex-item">Item 2</div>
+                            <div class="demo-flex-item">Item 3</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Practical Examples</h2>
+                <div class="grid grid-2">
+                    <div class="detail-box">
+                        <h3>Card Layout</h3>
+                        <p>Cards use consistent spacing internally and respond to different screen sizes.</p>
+                        <div class="card">
+                            <div class="card-header">
+                                <h4>Card Example</h4>
+                            </div>
+                            <p>This card demonstrates proper spacing with padding, margins, and responsive behavior.</p>
+                            <a href="#" class="card-link">Learn more →</a>
+                        </div>
+                    </div>
+
+                    <div class="detail-box">
+                        <h3>Section Layout</h3>
+                        <p>Sections have responsive padding that scales from 12 to 20 spacing units.</p>
+                        <div style="background: var(--color-background-alt); padding: var(--space-8); border-radius: var(--radius-lg);">
+                            <h4>Section Content</h4>
+                            <p style="margin-bottom: 0;">Sections scale padding responsively across breakpoints.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <div class="container">
+                <h2>Best Practices</h2>
+                <div class="grid grid-2">
+                    <div class="detail-box">
+                        <h4>Spacing Guidelines</h4>
+                        <ul class="list">
+                            <li>Always use the spacing scale (8px multiples)</li>
+                            <li>Don't mix arbitrary values with the scale</li>
+                            <li>Use consistent spacing between elements</li>
+                            <li>Group related content with tighter spacing</li>
+                            <li>Increase spacing between different sections</li>
+                            <li>Test spacing on all breakpoints</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h4>Layout Tips</h4>
+                        <ul class="list">
+                            <li>Mobile first: design for small screens first</li>
+                            <li>Use max-width containers for content readability</li>
+                            <li>Stack columns vertically on mobile</li>
+                            <li>Ensure 45-75 character line length for text</li>
+                            <li>Test touch targets on mobile (min 44x44px)</li>
+                            <li>Use white space to create visual hierarchy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Global Design System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .spacing-demo {
+            display: flex;
+            align-items: flex-end;
+            gap: var(--space-4);
+        }
+
+        .spacing-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--space-2);
+        }
+
+        .spacing-box span {
+            font-size: var(--font-size-xs);
+            text-align: center;
+            color: var(--color-text-tertiary);
+        }
+
+        .demo-grid-item {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: white;
+            padding: var(--space-8);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            font-weight: var(--font-weight-medium);
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .demo-flex-item {
+            background-color: var(--color-primary);
+            color: white;
+            padding: var(--space-4);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            font-weight: var(--font-weight-medium);
+            flex: 1;
+            min-width: 100px;
+        }
+    </style>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

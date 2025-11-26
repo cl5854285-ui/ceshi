@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors - Design System</title>
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/typography.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/utilities.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="index.html" class="logo">Design System</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="components.html" class="nav-link">Components</a></li>
+                <li><a href="colors.html" class="nav-link active">Colors</a></li>
+                <li><a href="typography.html" class="nav-link">Typography</a></li>
+                <li><a href="spacing.html" class="nav-link">Spacing</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero-title">Color Palette</h1>
+                <p class="hero-subtitle">Carefully curated colors for accessibility and visual harmony</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Primary Colors</h2>
+                <div class="grid grid-4">
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #2563eb;"></div>
+                        <h4>Primary</h4>
+                        <code>#2563eb</code>
+                        <small>Primary brand color</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #1e40af;"></div>
+                        <h4>Primary Dark</h4>
+                        <code>#1e40af</code>
+                        <small>Hover state</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #3b82f6;"></div>
+                        <h4>Primary Light</h4>
+                        <code>#3b82f6</code>
+                        <small>Active state</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #dbeafe;"></div>
+                        <h4>Primary Lighter</h4>
+                        <code>#dbeafe</code>
+                        <small>Background tint</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <div class="container">
+                <h2>Secondary Colors</h2>
+                <div class="grid grid-4">
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #8b5cf6;"></div>
+                        <h4>Secondary</h4>
+                        <code>#8b5cf6</code>
+                        <small>Accent color</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #7c3aed;"></div>
+                        <h4>Secondary Dark</h4>
+                        <code>#7c3aed</code>
+                        <small>Hover state</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #a78bfa;"></div>
+                        <h4>Secondary Light</h4>
+                        <code>#a78bfa</code>
+                        <small>Active state</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #ede9fe;"></div>
+                        <h4>Secondary Lighter</h4>
+                        <code>#ede9fe</code>
+                        <small>Background tint</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Status Colors</h2>
+                <div class="grid grid-4">
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #10b981;"></div>
+                        <h4>Success</h4>
+                        <code>#10b981</code>
+                        <small>Positive actions</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #f59e0b;"></div>
+                        <h4>Warning</h4>
+                        <code>#f59e0b</code>
+                        <small>Caution alerts</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #ef4444;"></div>
+                        <h4>Danger</h4>
+                        <code>#ef4444</code>
+                        <small>Error states</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #3b82f6;"></div>
+                        <h4>Info</h4>
+                        <code>#3b82f6</code>
+                        <small>Information</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <div class="container">
+                <h2>Neutral & Text Colors</h2>
+                <div class="grid grid-auto">
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #ffffff; border: 1px solid #e5e7eb;"></div>
+                        <h4>White</h4>
+                        <code>#ffffff</code>
+                        <small>Surface</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #f9fafb;"></div>
+                        <h4>Background</h4>
+                        <code>#f9fafb</code>
+                        <small>Alternate background</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #1f2937;"></div>
+                        <h4>Text Primary</h4>
+                        <code>#1f2937</code>
+                        <small>Primary text</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #4b5563;"></div>
+                        <h4>Text Secondary</h4>
+                        <code>#4b5563</code>
+                        <small>Secondary text</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #9ca3af;"></div>
+                        <h4>Text Tertiary</h4>
+                        <code>#9ca3af</code>
+                        <small>Tertiary text</small>
+                    </div>
+                    <div class="color-swatch">
+                        <div class="swatch" style="background-color: #e5e7eb;"></div>
+                        <h4>Border</h4>
+                        <code>#e5e7eb</code>
+                        <small>Border color</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Usage Guidelines</h2>
+                <div class="grid grid-2">
+                    <div class="detail-box">
+                        <h3>Accessibility</h3>
+                        <p>All color combinations meet WCAG AA standards for contrast ratios. Ensure sufficient contrast between text and background colors.</p>
+                        <ul class="list">
+                            <li>Minimum 4.5:1 for body text</li>
+                            <li>Minimum 3:1 for large text</li>
+                            <li>Don't rely solely on color to convey meaning</li>
+                        </ul>
+                    </div>
+                    <div class="detail-box">
+                        <h3>Best Practices</h3>
+                        <p>Use colors purposefully and consistently throughout your design.</p>
+                        <ul class="list">
+                            <li>Use status colors for alerts and feedback</li>
+                            <li>Primary color for main CTAs</li>
+                            <li>Secondary for supporting elements</li>
+                            <li>Test with color blindness simulators</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Global Design System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .color-swatch {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: all var(--transition-base);
+        }
+
+        .color-swatch:hover {
+            border-color: var(--color-border-dark);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .swatch {
+            width: 100%;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition-base);
+        }
+
+        .color-swatch:hover .swatch {
+            height: 150px;
+        }
+
+        .color-swatch h4 {
+            padding: var(--space-3) var(--space-4) var(--space-1);
+            margin-bottom: 0;
+        }
+
+        .color-swatch code {
+            display: block;
+            padding: var(--space-2) var(--space-4);
+            font-size: var(--font-size-xs);
+            background: transparent;
+        }
+
+        .color-swatch small {
+            display: block;
+            padding: 0 var(--space-4) var(--space-3);
+            color: var(--color-text-tertiary);
+        }
+    </style>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
